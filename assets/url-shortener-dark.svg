@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="url-shortener Base62 Hash Funnel SVG">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="0" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0B1018"/>
+    </linearGradient>
+    <pattern id="dots-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <radialGradient id="haloIn-dark" cx="240" cy="325" r="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haloKey-dark" cx="935" cy="325" r="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="funnelFill-dark" x1="410" y1="325" x2="760" y2="325" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#A78BFA" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="ribbonGrad-dark" x1="120" y1="325" x2="800" y2="325" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.78"/>
+      <stop offset="55%" stop-color="#A78BFA" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.92"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .hash-pulse {
+        offset-path: path("M 132,325 C 310,325 460,325 796,325");
+        animation: travel 4.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+      }
+      @keyframes travel {
+        0%   { offset-distance: 0%; opacity: 0; }
+        12%  { opacity: 1; }
+        88%  { opacity: 1; }
+        100% { offset-distance: 100%; opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .hash-pulse { animation: none; offset-distance: 52%; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Studio Canvas &amp; Drafting Dot Grid -->
+  <rect x="0" y="0" width="1200" height="620" rx="20" fill="url(#bg-dark)"/>
+  <rect x="0" y="0" width="1200" height="620" rx="20" fill="url(#dots-dark)" opacity="0.55"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="618.5" rx="19.25" fill="none" stroke="#94A3B8" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <circle cx="240" cy="325" r="170" fill="url(#haloIn-dark)"/>
+  <circle cx="935" cy="325" r="145" fill="url(#haloKey-dark)"/>
+  <line x1="88" y1="325" x2="1112" y2="325" stroke="#475569" stroke-opacity="0.42" stroke-width="1" stroke-dasharray="3 6"/>
+  <rect x="88" y="198" width="322" height="254" rx="14" fill="#161B22" fill-opacity="0.65" stroke="#475569" stroke-opacity="0.40" stroke-width="1"/>
+  <rect x="104" y="211.0" width="290" height="20" rx="5" fill="#111827" fill-opacity="0.92" stroke="#8B949E" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="116" cy="221.0" r="2.8" fill="#8B949E"/>
+  <text x="128" y="224.5" class="mono" font-size="10.5" fill="#CBD5E1">https://</text>
+  <path d="M 410,221.0 C 540,221.0 643,297.0 758,297.0" fill="none" stroke="#8B949E" stroke-width="1.45" stroke-opacity="0.62"/>
+  <circle cx="410" cy="221.0" r="2.6" fill="#8B949E" stroke="#161B22" stroke-width="1"/>
+  <rect x="104" y="240.7" width="290" height="20" rx="5" fill="#111827" fill-opacity="0.92" stroke="#60A5FA" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="116" cy="250.7" r="2.8" fill="#60A5FA"/>
+  <text x="128" y="254.2" class="mono" font-size="10.5" fill="#CBD5E1">archive.dev/</text>
+  <path d="M 410,250.7 C 540,250.7 643,305.0 758,305.0" fill="none" stroke="#60A5FA" stroke-width="1.45" stroke-opacity="0.62"/>
+  <circle cx="410" cy="250.7" r="2.6" fill="#60A5FA" stroke="#161B22" stroke-width="1"/>
+  <rect x="104" y="270.4" width="290" height="20" rx="5" fill="#111827" fill-opacity="0.92" stroke="#60A5FA" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="116" cy="280.4" r="2.8" fill="#60A5FA"/>
+  <text x="128" y="283.9" class="mono" font-size="10.5" fill="#CBD5E1">2026/papers/</text>
+  <path d="M 410,280.4 C 540,280.4 643,313.0 758,313.0" fill="none" stroke="#60A5FA" stroke-width="1.45" stroke-opacity="0.62"/>
+  <circle cx="410" cy="280.4" r="2.6" fill="#60A5FA" stroke="#161B22" stroke-width="1"/>
+  <rect x="104" y="300.1" width="290" height="20" rx="5" fill="#111827" fill-opacity="0.92" stroke="#A78BFA" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="116" cy="310.1" r="2.8" fill="#A78BFA"/>
+  <text x="128" y="313.6" class="mono" font-size="10.5" fill="#CBD5E1">payoff-topology/</text>
+  <path d="M 410,310.1 C 540,310.1 643,321.0 758,321.0" fill="none" stroke="#A78BFA" stroke-width="1.45" stroke-opacity="0.62"/>
+  <circle cx="410" cy="310.1" r="2.6" fill="#A78BFA" stroke="#161B22" stroke-width="1"/>
+  <rect x="104" y="329.8" width="290" height="20" rx="5" fill="#111827" fill-opacity="0.92" stroke="#A78BFA" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="116" cy="339.8" r="2.8" fill="#A78BFA"/>
+  <text x="128" y="343.3" class="mono" font-size="10.5" fill="#CBD5E1">manifold-slices/</text>
+  <path d="M 410,339.8 C 540,339.8 643,329.0 758,329.0" fill="none" stroke="#A78BFA" stroke-width="1.45" stroke-opacity="0.62"/>
+  <circle cx="410" cy="339.8" r="2.6" fill="#A78BFA" stroke="#161B22" stroke-width="1"/>
+  <rect x="104" y="359.5" width="290" height="20" rx="5" fill="#111827" fill-opacity="0.92" stroke="#F7CE5B" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="116" cy="369.5" r="2.8" fill="#F7CE5B"/>
+  <text x="128" y="373.0" class="mono" font-size="10.5" fill="#CBD5E1">equilibrium-map/</text>
+  <path d="M 410,369.5 C 540,369.5 643,337.0 758,337.0" fill="none" stroke="#F7CE5B" stroke-width="1.45" stroke-opacity="0.62"/>
+  <circle cx="410" cy="369.5" r="2.6" fill="#F7CE5B" stroke="#161B22" stroke-width="1"/>
+  <rect x="104" y="389.2" width="290" height="20" rx="5" fill="#111827" fill-opacity="0.92" stroke="#FB7185" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="116" cy="399.2" r="2.8" fill="#FB7185"/>
+  <text x="128" y="402.7" class="mono" font-size="10.5" fill="#CBD5E1">render?theme=dark</text>
+  <path d="M 410,399.2 C 540,399.2 643,345.0 758,345.0" fill="none" stroke="#FB7185" stroke-width="1.45" stroke-opacity="0.62"/>
+  <circle cx="410" cy="399.2" r="2.6" fill="#FB7185" stroke="#161B22" stroke-width="1"/>
+  <rect x="104" y="418.9" width="290" height="20" rx="5" fill="#111827" fill-opacity="0.92" stroke="#34D399" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="116" cy="428.9" r="2.8" fill="#34D399"/>
+  <text x="128" y="432.4" class="mono" font-size="10.5" fill="#CBD5E1">&amp;ref=portfolio-v4</text>
+  <path d="M 410,428.9 C 540,428.9 643,353.0 758,353.0" fill="none" stroke="#34D399" stroke-width="1.45" stroke-opacity="0.62"/>
+  <circle cx="410" cy="428.9" r="2.6" fill="#34D399" stroke="#161B22" stroke-width="1"/>
+  <path d="M 410,198 C 535,198 618,286 758,286 L 758,364 C 618,364 535,452 410,452 Z" fill="url(#funnelFill-dark)" stroke="url(#ribbonGrad-dark)" stroke-width="1.8"/>
+  <ellipse cx="468" cy="325" rx="8" ry="122" fill="none" stroke="#475569" stroke-opacity="0.58" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text x="468" y="467.0" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#8B949E">SHA-256</text>
+  <ellipse cx="542" cy="325" rx="8" ry="92" fill="none" stroke="#475569" stroke-opacity="0.58" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text x="542" y="437.0" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#8B949E">TRUNC</text>
+  <ellipse cx="618" cy="325" rx="8" ry="63" fill="none" stroke="#475569" stroke-opacity="0.58" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text x="618" y="408.0" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#8B949E">MOD 62</text>
+  <ellipse cx="690" cy="325" rx="8" ry="44" fill="none" stroke="#475569" stroke-opacity="0.58" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text x="690" y="389.0" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#8B949E">ENCODE</text>
+  <line x1="758" y1="325" x2="808" y2="325" stroke="#34D399" stroke-width="2.2" stroke-opacity="0.85"/>
+  <circle cx="758" cy="325" r="4" fill="#34D399" stroke="#161B22" stroke-width="1.5"/>
+  <g class="hash-pulse"><circle r="7.5" fill="#60A5FA" fill-opacity="0.24"/><circle r="3.6" fill="#60A5FA" stroke="#161B22" stroke-width="1.4"/></g>
+  <rect x="808" y="266" width="304" height="118" rx="16" fill="#111827" stroke="#34D399" stroke-opacity="0.58" stroke-width="1.6"/>
+  <text x="960.0" y="254" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="0.14em" fill="#34D399">SHORT KEY · 6 CHARS</text>
+  <rect x="825.0" y="290" width="40" height="54" rx="8" fill="#161B22" stroke="#34D399" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="845.0" y="325" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#F1F5F9">a</text>
+  <text x="845.0" y="364" text-anchor="middle" class="mono" font-size="9" fill="#8B949E">36</text>
+  <rect x="871.0" y="290" width="40" height="54" rx="8" fill="#161B22" stroke="#34D399" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="891.0" y="325" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#F1F5F9">9</text>
+  <text x="891.0" y="364" text-anchor="middle" class="mono" font-size="9" fill="#8B949E">09</text>
+  <rect x="917.0" y="290" width="40" height="54" rx="8" fill="#161B22" stroke="#34D399" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="937.0" y="325" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#F1F5F9">K</text>
+  <text x="937.0" y="364" text-anchor="middle" class="mono" font-size="9" fill="#8B949E">20</text>
+  <rect x="963.0" y="290" width="40" height="54" rx="8" fill="#161B22" stroke="#34D399" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="983.0" y="325" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#F1F5F9">3</text>
+  <text x="983.0" y="364" text-anchor="middle" class="mono" font-size="9" fill="#8B949E">03</text>
+  <rect x="1009.0" y="290" width="40" height="54" rx="8" fill="#161B22" stroke="#34D399" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="1029.0" y="325" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#F1F5F9">m</text>
+  <text x="1029.0" y="364" text-anchor="middle" class="mono" font-size="9" fill="#8B949E">48</text>
+  <rect x="1055.0" y="290" width="40" height="54" rx="8" fill="#161B22" stroke="#34D399" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="1075.0" y="325" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#F1F5F9">X</text>
+  <text x="1075.0" y="364" text-anchor="middle" class="mono" font-size="9" fill="#8B949E">33</text>
+  <text x="960.0" y="408" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">mahi.sh/<tspan fill="#34D399" font-weight="700">a9K3mX</tspan></text>
+  <g><polyline points="248,198 248,150 326,150" fill="none" stroke="#60A5FA" stroke-width="1.1" stroke-opacity="0.72"/><text x="334" y="146" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#60A5FA">INPUT RIBBON</text><text x="334" y="161" class="mono" font-size="10" fill="#8B949E">128-byte raw URI</text></g>
+  <g><polyline points="960,384 960,446 882,446" fill="none" stroke="#34D399" stroke-width="1.1" stroke-opacity="0.72"/><text x="874" y="442" text-anchor="end" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#34D399">21.3× COMPRESSION</text><text x="874" y="457" text-anchor="end" class="mono" font-size="10" fill="#8B949E">base62 alphabet [0-9a-zA-Z]</text></g>
+
+  <!-- Top Editorial Plate Header -->
+  <g transform="translate(36, 38)">
+    <text x="0" y="0" class="mono" font-size="10" font-weight="600" letter-spacing="0.16em" fill="#8B949E">FIG. 38 — DEEP OBSERVATORY</text>
+    <text x="0" y="24" class="sans" font-size="20" font-weight="700" letter-spacing="-0.02em" fill="#F1F5F9">Base62 Hash Funnel &amp; Key Compression</text>
+    <text x="0" y="42" class="mono" font-size="11" fill="#CBD5E1">62⁶ = 56.8B keys  ·  SHA-256 digest → 6-char slug</text>
+  </g>
+
+  <!-- Top-Right Telemetry Spec -->
+  <g transform="translate(1164, 42)" text-anchor="end">
+    <text x="0" y="0" class="mono" font-size="10" font-weight="600" letter-spacing="0.12em" fill="#8B949E">CODEC &apos;BASE62 &apos;COLLISION-SAFE</text>
+    <text x="0" y="18" class="mono" font-size="11" fill="#CBD5E1">in = <tspan fill="#60A5FA" font-weight="700">128 B</tspan>  ·  out = <tspan fill="#34D399" font-weight="700">6 B</tspan>  ·  ratio = 21.3×</text>
+  </g>
+
+  <!-- Bottom Margin Legend -->
+  <g transform="translate(36, 592)" class="mono" font-size="10" fill="#CBD5E1">
+    <circle cx="5" cy="-3.5" r="4" fill="#60A5FA"/>
+    <text x="15" y="0">URL Ribbon</text>
+    <line x1="112" y1="-3.5" x2="132" y2="-3.5" stroke="#A78BFA" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="140" y="0">Hash Folding</text>
+    <rect x="248" y="-8" width="10" height="9" rx="2" fill="#34D399" fill-opacity="0.85"/>
+    <text x="265" y="0">Base62 Key</text>
+    <circle cx="364" cy="-3.5" r="4" fill="#F7CE5B"/>
+    <text x="374" y="0">Digest Packet</text>
+  </g>
+
+  <!-- Bottom-Right Watermark -->
+  <text x="1164" y="592" text-anchor="end" class="mono" font-size="10" letter-spacing="0.06em" fill="#8B949E">github.com/mahinigam/url-shortener</text>
+</svg>

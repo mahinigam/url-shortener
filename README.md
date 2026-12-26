@@ -2,6 +2,16 @@
 
 > A sleek, production-ready URL shortener built with React 19, TypeScript, and Material-UI featuring a beautiful glassmorphism design.
 
+<p align="center">
+  <a href="https://url-shortener-rho-one.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/url-shortener-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/url-shortener-light.svg" />
+      <img alt="url-shortener — adaptive editorial SVG plate" src="./assets/url-shortener-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
 ![URL Shortener](https://img.shields.io/badge/React-19-blue?style=flat-square&logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue?style=flat-square&logo=typescript)
 ![Material-UI](https://img.shields.io/badge/Material--UI-5.17-blue?style=flat-square&logo=mui)
